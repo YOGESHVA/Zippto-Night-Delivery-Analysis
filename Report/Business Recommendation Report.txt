@@ -1,0 +1,80 @@
+# ZIPPTO – CFO BUSINESS DECISION REPORT
+
+**Project:** Midnight Free Delivery Experiment  
+**Analysis Period:** 28 September 2026 – November 2026  
+**Total Assigned Customers:** 42,000  
+
+---
+
+## 1. EXECUTIVE SUMMARY
+
+Zippto conducted an experiment to understand whether offering free delivery between midnight and 4:00 AM could increase customer orders.
+
+The analysis shows that free delivery increased night order frequency. However, the conversion improvement was not statistically significant, and variable contribution margin per order decreased.
+
+Based on the financial and statistical results, a broad rollout of free delivery is not recommended.
+
+## 2. KEY BUSINESS FINDINGS
+
+**Experiment Group Comparison**
+
+| Metric | Control Group | Free Delivery Group |
+|---|---:|---:|
+| Assigned Customers | 20,902 | 21,098 |
+| Night Delivered Orders | 13,589 | 15,754 |
+| Conversion Rate | 21.18% | 21.53% |
+| Night AOV | ₹474.54 | ₹475.54 |
+| Variable Contribution Per Order | ₹61.99 | ₹37.26 |
+
+### Key Observations
+
+1. Night order frequency increased by approximately 14.85% in the free delivery group.
+2. Conversion rate improved by only 0.35 percentage points.
+3. The conversion result was not statistically significant (p-value = 0.3773).
+4. Average Order Value increased by approximately ₹1.
+5. Variable contribution per order decreased from ₹61.99 to ₹37.26.
+
+## 3. FINANCIAL IMPACT
+
+After allocating fixed night-store operating costs proportionally:
+
+| Metric | Control Group | Free Delivery Group |
+|---|---:|---:|
+| Allocated Contribution | -₹1,29,098.92 | -₹5,39,214.51 |
+| Contribution Per Order | -₹9.50 | -₹34.23 |
+
+**Important Note:** Fixed night-store costs are shared operating costs allocated proportionally between the experiment groups. This allocation does not mean that free delivery directly caused all these fixed costs.
+
+## 4. BUSINESS RISKS
+
+- Increased order frequency does not automatically mean increased profitability.
+- Conversion improvement was not statistically significant.
+- Free delivery reduced variable contribution per order.
+- A longer monitoring period may be needed to understand customer behaviour and financial sustainability.
+
+## 5. FINAL RECOMMENDATION
+
+Based on the analysis, Zippto should NOT introduce free delivery for all midnight orders.
+
+Instead, the company should:
+
+1. Continue targeted free delivery experiments for selected customer segments.
+2. Monitor night order frequency and repeat customer behaviour.
+3. Track conversion rate and average order value.
+4. Monitor variable contribution margin per order.
+5. Evaluate total contribution after fixed operating costs.
+
+A wider rollout should only be considered when the experiment demonstrates sustainable financial benefits.
+
+## 6. CONCLUSION
+
+The experiment shows that free delivery can encourage customers to place more night orders. However, the increase in order frequency did not translate into better contribution margin.
+
+Therefore, Zippto should focus on improving customer activity while maintaining profitability before considering a full-scale rollout.
+
+---
+
+**Prepared for:** Zippto Management  
+**Report:** CFO Business Decision Report  
+**Project:** Night Delivery Free Delivery Experiment
+

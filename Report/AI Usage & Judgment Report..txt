@@ -1,0 +1,87 @@
+# ZIPPTO – AI USAGE & JUDGMENT REPORT
+
+**Project:** Midnight Free Delivery Experiment  
+**Role:** Data Analyst – Project Analysis  
+**Tools Used:** Python, MySQL, Excel, Power BI, and AI Assistance
+
+---
+
+## 1. HOW I USED AI
+
+I used AI as a supporting tool throughout the Zippto Data Analysis project.
+
+**Python – Data Cleaning**
+- Used AI to understand data-cleaning techniques.
+- Took help with missing values, duplicate records, and date-time conversions.
+- Used AI explanations to troubleshoot Python errors.
+
+**SQL – Business Analysis**
+- Took assistance in writing SQL queries.
+- Used SQL to answer business questions about orders, customers, stores, and delivery performance.
+- Used AI to understand joins, aggregations, and business metrics.
+
+**Statistics – A/B Testing**
+- Used AI to understand hypothesis testing and p-values.
+- Took assistance in interpreting conversion rates and order frequency.
+- Verified the statistical results using Python.
+
+**Power BI – Dashboard Development**
+- Used AI to write and understand DAX measures.
+- Took assistance in creating KPIs, calculated columns, and dashboard visuals.
+- Used AI to troubleshoot formula errors.
+
+**Business Reporting**
+- Used AI to organize findings and prepare business recommendations.
+- Reviewed the results before making the final recommendation.
+
+## 2. WHAT I VERIFIED MANUALLY
+
+I did not blindly trust AI-generated answers.
+
+I manually verified:
+
+1. Cleaned data counts and records.
+2. SQL query results against the project data.
+3. Business calculations such as conversion rate, AOV, and contribution margin.
+4. Statistical test results and p-values.
+5. Power BI measures and calculated columns.
+6. Dashboard KPIs against the analysis results.
+
+## 3. AN EXAMPLE OF AN AI MISTAKE
+
+During Power BI development, I encountered an error because a suggested DAX formula used an incorrect column name:
+
+**Incorrect column name:** `ride_cost_per_hour`
+
+**Actual column name:** `rider_cost_per_order`
+
+Power BI displayed a column-not-found error.
+
+I checked the actual dataset column names, corrected the formula, and tested it again.
+
+This experience taught me that AI-generated formulas must always be checked against the actual dataset.
+
+## 4. WHAT I LEARNED
+
+Through this project, I learned that:
+
+- AI can save time during data analysis.
+- AI can help explain difficult concepts in simple language.
+- AI-generated SQL queries and DAX formulas may contain mistakes.
+- Data validation and manual verification are important.
+- Business decisions should be based on actual data and evidence.
+
+## 5. MY FINAL JUDGMENT
+
+I used AI as an assistant, not as a replacement for my own analysis.
+
+I was responsible for checking the data, validating calculations, interpreting results, and making the final business recommendation.
+
+The final decision for the Zippto experiment was based on the project's statistical and financial findings.
+
+---
+
+**Prepared by:** Data Analyst Project Candidate  
+**Project:** Zippto – Midnight Free Delivery Experiment  
+**Report:** AI Usage & Judgment Report
+
